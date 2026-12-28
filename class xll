@@ -1,0 +1,32 @@
+class string:
+    def __init__(self):
+        self.upper=0
+        self.lower=0
+        self.vowel=0
+        self.consonant=0
+        self.space=0
+        self.string=""
+    def get_string(self):
+        self.string=input("Enter a string: ")
+    def count(self):
+        for ch in self.string:
+            if ch in self.string:
+                if ch.isupper():
+                    self.upper+=1
+                elif ch.islower():
+                    self.lower+=1
+                elif ch in 'aeiouAEIOU':
+                    self.vowel+=1
+                if ch==' ':
+                    self.space+=1
+                self.consonant=self.upper+self.lower-self.vowel
+    def display(self):
+        print("Uppercase letters:", self.upper)
+        print("Lowercase letters:", self.lower)
+        print("Vowels:", self.vowel)
+        print("Consonants:", self.consonant)
+        print("Spaces:", self.space)
+s=string()
+s.get_string()
+s.count()
+s.display()
